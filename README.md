@@ -1,4 +1,4 @@
-![Banner](https://pbs.twimg.com/profile_banners/1912408979470270464/1744789455/1500x500)
+![Banner](https://github.com/user-attachments/assets/f00ee290-0fbc-4d79-9460-88d97ddc234c)
 
 Hello there 🏌️
 ---
