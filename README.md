@@ -5,7 +5,9 @@ Hello there 🏌️
 
 
 > npx show shulkwisec@latest.
-* **[bb-huge 🤗](https://x.com/ShulkwiSEC/status/2055370949763994080)** - Personal bug bounty findings hub and multi-agent orchestration.
+* **[BB-Huge Pro 🤗](https://shulkwisec.github.io/bb-huge-pro/)** - BB-Huge Pro — self-hosted bug bounty workbench for hunters & AI security engineers: typed Knowledge Graph (v9) with exploit-chain inference, 3-layer FalkorDB GraphRAG, multi-agent Harness, 24-stage recon, 121 MCP tools, and Practice Lab.
+  `BugBounty` `AI` `Agents` `Orchestration` `Harness` `BB-Huge Edition`
+* **[BB-Huge 🤗](https://x.com/ShulkwiSEC/status/2055370949763994080)** - Personal bug bounty findings hub and multi-agent orchestration.
   `BugBounty` `AI` `Agents` `Orchestration` `bb-operator`
 * **[emmu — The Autonomous Cyber AI Bridge](https://shulkwisec.github.io/post/emmu-The-Autonomous-Cyber-AI-Bridge/)** - An AI bridge that thinks, hacks, and reports for you.
   `AI` `BugBounty` `CTF` `Claude` `Gemini`
